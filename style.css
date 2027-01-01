@@ -173,3 +173,43 @@ body{font-size:16px}
   height: auto;
   border-radius: 8px;
 }
+
+/* Desktop layout width fix */
+body {
+  width: 100%;
+  min-width: 320px;
+}
+
+main {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+}
+
+main > .section {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Website preview */
+.website-preview {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 70px 24px;
+  text-align: center;
+}
+
+.preview-image {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+@media (max-width: 560px) {
+  .website-preview {
+    padding: 60px 18px;
+  }
+}
