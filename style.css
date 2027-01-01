@@ -143,3 +143,33 @@ body{font-size:16px}
 .wa-float{width:52px;height:52px;font-size:29px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.website-preview {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.website-preview .section-heading {
+  margin-bottom: 35px;
+}
+
+.website-preview .section-heading span {
+  color: #a607ee;
+}
+
+.preview-image {
+  max-width: 650px;
+  margin: auto;
+  padding: 10px;
+  border: 1px solid #a607ee;
+  border-radius: 15px;
+  background: #10091b;
+  overflow: hidden;
+}
+
+.preview-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
